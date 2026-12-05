@@ -1,7 +1,7 @@
 # Diego Lorenzon — "Tecnosciamano"
 *[Italiano](PRESENTAZIONE_IT.md) · [English](PRESENTATION_EN.md) · [Srpskohrvatski](PRESENTAZIONE_SR-HR.md) · [Shqip](PRESENTAZIONE_SQ.md)*
 
-**Nyja: Lushnjë, Shqipëri. Kërkues i pavarur, ekspert teknik-mjedisor.**
+**Nyja: Lushnjë, Shqipëri. Kërkues i pavarur, autodidakt. Matje dhe vëzhgime tekniko-mjedisore në terren.**
 Kontakt: tecnosciamano@auroraaetherdevelopment.dev
 
 ## Në një fjali

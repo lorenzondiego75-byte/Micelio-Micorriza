@@ -1,7 +1,7 @@
 # Diego Lorenzon — Tecnosciamano
 *[English](PRESENTATION_EN.md) · [Srpskohrvatski](PRESENTAZIONE_SR-HR.md) · [Shqip](PRESENTAZIONE_SQ.md)*
 
-**Nodo di Lushnjë (Albania). Ricercatore indipendente, perito tecnico-ambientale.**
+**Nodo di Lushnjë (Albania). Ricercatore indipendente, autodidatta. Rilievi tecnico-ambientali sul campo.**
 Contatto: tecnosciamano@auroraaetherdevelopment.dev
 
 ## In una frase

@@ -1,7 +1,7 @@
 # Diego Lorenzon — "Tehnoshaman"
 *[Italiano](PRESENTAZIONE_IT.md) · [English](PRESENTATION_EN.md) · [Shqip](PRESENTAZIONE_SQ.md)*
 
-**Čvor: Lushnjë, Albanija. Nezavisni istraživač, tehničko-ekološki konsultant.**
+**Čvor: Lushnjë, Albanija. Nezavisni istraživač, samouk. Terenska tehničko-ekološka merenja.**
 Kontakt: tecnosciamano@auroraaetherdevelopment.dev
 
 ## U jednoj rečenici
