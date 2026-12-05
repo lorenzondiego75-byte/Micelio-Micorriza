@@ -1,4 +1,5 @@
 # PROTOCOLLO DI MISURA — VISOKO / ZAVIDOVIĆI
+*[Shqip](PROTOCOLLO_MISURA_VISOKO_SQ.md) · [Srpskohrvatski](PROTOCOLLO_MISURA_VISOKO_SR-HR.md)*
 
 Versione 1.0 · 5 dicembre 2026 · Diego Lorenzon (nodo Lushnjë)
 

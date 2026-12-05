@@ -12,7 +12,7 @@ Una rete non si annuncia: si rende riconoscibile. Questo pacchetto contiene ciò
 | Percorso | Cosa è |
 |---|---|
 | `PRESENTAZIONE_IT.md` · `PRESENTATION_EN.md` · `PRESENTAZIONE_SR-HR.md` · `PRESENTAZIONE_SQ.md` | scheda di una pagina in quattro lingue: chi, cosa, metodo, artefatti |
-| `PROTOCOLLO_MISURA_VISOKO.md` | schede di misura per archeoacustica, geomagnetismo, campione litico, sfere |
+| `PROTOCOLLO_MISURA_VISOKO.md` | schede di misura per archeoacustica, geomagnetismo, campione litico, sfere — anche in [shqip](PROTOCOLLO_MISURA_VISOKO_SQ.md) e [srpskohrvatski](PROTOCOLLO_MISURA_VISOKO_SR-HR.md) |
 | `strumenti/spectral_scan.py` | spettro medio di un WAV di campo, con confronto segnale/fondo |
 | `strumenti/selftest.py` | verifica che lo strumento misuri davvero ciò che dichiara |
 | `dati/schema_misure.csv` | schema unico delle misure, una riga per misura |
