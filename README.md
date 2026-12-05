@@ -18,6 +18,8 @@ Una rete non si annuncia: si rende riconoscibile. Questo pacchetto contiene ciò
 | `dati/schema_misure.csv` | schema unico delle misure, una riga per misura |
 | `dati/README.md` | stato dei dati: cosa è pubblico, cosa è in preparazione |
 | `COMUNITA.md` | a chi parliamo e come, senza spam |
+| `CONTRIBUTING.md` | come si porta un dato: procedura, lingue, regole |
+| `CITATION.cff` | come citare il repository |
 
 ## Metodo (la parte non negoziabile)
 

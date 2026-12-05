@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Se usi questo protocollo o questi strumenti, cita il repository."
+title: "Micelio-Micorriza: metodo, protocollo di misura e strumenti aperti"
+type: software
+authors:
+  - family-names: "Lorenzon"
+    given-names: "Diego"
+    alias: "Tecnosciamano"
+    city: "Lushnjë"
+    country: "AL"
+    email: "tecnosciamano@auroraaetherdevelopment.dev"
+    website: "https://auroraaetherdevelopment.dev"
+repository-code: "https://github.com/lorenzondiego75-byte/Micelio-Micorriza"
+url: "https://github.com/lorenzondiego75-byte/Micelio-Micorriza"
+license: CC-BY-SA-4.0
+version: "0.1.0"
+date-released: "2026-12-05"
+keywords:
+  - archaeoacoustics
+  - mycelium
+  - citizen science
+  - open data
+  - Albania
+  - Visoko
+  - Zavidovici
+abstract: >-
+  Metodo e strumenti per una rete di ricerca indipendente su suono, territorio e
+  micelio. Comprende un protocollo di misura in quattro schede (archeoacustica,
+  geomagnetismo, campione litico, sfere litiche) e uno strumento di analisi
+  spettrale con autotest, con etichette epistemologiche MISURATO / DEDOTTO /
+  PROPOSTO.
