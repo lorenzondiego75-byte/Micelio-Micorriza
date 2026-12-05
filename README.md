@@ -1,5 +1,7 @@
 # Progetto Micelio — pacchetto minimo aperto
 
+*Italiano · [English](#english) · [Srpskohrvatski](#srpskohrvatski) · [Shqip](#shqip)*
+
 Una rete non si annuncia: si rende riconoscibile. Questo pacchetto contiene ciò che serve a un'altra persona — micologa, archeoacustica, civic-hacker — per capire in dieci minuti **cosa facciamo, come misuriamo e dove può agganciarsi**.
 
 **Contatto:** tecnosciamano@auroraaetherdevelopment.dev
@@ -9,7 +11,7 @@ Una rete non si annuncia: si rende riconoscibile. Questo pacchetto contiene ciò
 
 | Percorso | Cosa è |
 |---|---|
-| `PRESENTAZIONE_IT.md` · `PRESENTATION_EN.md` | scheda di una pagina: chi, cosa, metodo, artefatti |
+| `PRESENTAZIONE_IT.md` · `PRESENTATION_EN.md` · `PRESENTAZIONE_SR-HR.md` · `PRESENTAZIONE_SQ.md` | scheda di una pagina in quattro lingue: chi, cosa, metodo, artefatti |
 | `PROTOCOLLO_MISURA_VISOKO.md` | schede di misura per archeoacustica, geomagnetismo, campione litico, sfere |
 | `strumenti/spectral_scan.py` | spettro medio di un WAV di campo, con confronto segnale/fondo |
 | `strumenti/selftest.py` | verifica che lo strumento misuri davvero ciò che dichiara |
@@ -40,3 +42,29 @@ Il Micelio non è un'organizzazione: è un modo di collegare persone che lavoran
 ## Licenza
 
 Testi: CC BY-SA 4.0. Codice: MIT. I dati di campo attendono una decisione condivisa sulla licenza prima della pubblicazione.
+
+---
+
+## English
+
+A network is not announced, it is made recognisable. This package gives another person — mycologist, archaeoacoustician, civic hacker — what is needed to understand in ten minutes **what we do, how we measure, and where they can plug in**.
+
+Every claim carries a label: **MEASURED** (ours, reproducible, instrument declared), **INFERRED** (reasoning, to be verified), **PROPOSED** (a third party's thesis, cited as such). On Visoko and Zavidovići the literature is divided; this project asks no one to believe either side — it asks for measurement and a written method.
+
+Full one-page presentation: [`PRESENTATION_EN.md`](PRESENTATION_EN.md).
+
+## Srpskohrvatski
+
+Mreža se ne objavljuje — ona se čini prepoznatljivom. Ovaj paket daje drugoj osobi — mikologu, arheoakustičaru, civic-hackeru — ono što joj treba da za deset minuta shvati **šta radimo, kako merimo i gde se može priključiti**.
+
+Svaka tvrdnja nosi oznaku: **IZMERENO** (naše, ponovljivo, instrument naveden), **IZVEDENO** (zaključak, tek za proveru), **PREDLOŽENO** (teza trećih, citirana kao takva). O Visokom i Zavidovićima literatura je podeljena; ovaj projekat ne traži da se veruje ni jednoj strani — traži merenje i napisan metod.
+
+Cela predstava na jednoj strani: [`PRESENTAZIONE_SR-HR.md`](PRESENTAZIONE_SR-HR.md).
+
+## Shqip
+
+Një rrjet nuk shpallet: bëhet i dallueshëm. Ky paketë i jep një personi tjetër — mikolog, arkeoakustikan, civic-hacker — atë që i duhet për të kuptuar në dhjetë minuta **çfarë bëjmë, si masim dhe ku mund të lidhet**.
+
+Çdo pohim mban një etiketë: **MATUR** (i yni, i përsëritshëm, instrument i deklaruar), **NXJERRË** (përfundim, ende për verifikim), **PROPOZUAR** (tezë e të tretëve, e cituar si e tillë). Për Visoko dhe Zavidovići literatura është e ndarë; ky projekt nuk kërkon të besohet asnjëra palë — kërkon matje dhe një metodë të shkruar.
+
+Prezantimi i plotë një faqe: [`PRESENTAZIONE_SQ.md`](PRESENTAZIONE_SQ.md).

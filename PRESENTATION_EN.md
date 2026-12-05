@@ -1,4 +1,5 @@
 # Diego Lorenzon — "Tecnosciamano"
+*[Italiano](PRESENTAZIONE_IT.md) · [Srpskohrvatski](PRESENTAZIONE_SR-HR.md) · [Shqip](PRESENTAZIONE_SQ.md)*
 
 **Node: Lushnjë, Albania. Independent researcher and environmental technical consultant.**
 Contact: tecnosciamano@auroraaetherdevelopment.dev
