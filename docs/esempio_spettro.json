@@ -1,0 +1,85 @@
+{
+  "file": "/tmp/micelio_selftest_mx_ao261/segnale.wav",
+  "sample_rate": 192000,
+  "durata_s": 12.0,
+  "rms_dbfs": -53.52,
+  "nfft": 65536,
+  "risoluzione_hz": 2.93,
+  "picchi": [
+    {
+      "hz": 28300.78,
+      "dbfs": -60.45
+    },
+    {
+      "hz": 52.73,
+      "dbfs": -81.42
+    },
+    {
+      "hz": 61.52,
+      "dbfs": -82.68
+    },
+    {
+      "hz": 73.24,
+      "dbfs": -84.53
+    },
+    {
+      "hz": 96.68,
+      "dbfs": -86.88
+    },
+    {
+      "hz": 128.91,
+      "dbfs": -88.26
+    },
+    {
+      "hz": 120.12,
+      "dbfs": -88.45
+    },
+    {
+      "hz": 114.26,
+      "dbfs": -88.71
+    }
+  ],
+  "bersaglio_hz": 28300.0,
+  "livello_bersaglio_dbfs": -60.45,
+  "fondo": {
+    "file": "/tmp/micelio_selftest_mx_ao261/controllo.wav",
+    "rms_dbfs": -54.03,
+    "picchi": [
+      {
+        "hz": 52.73,
+        "dbfs": -81.41
+      },
+      {
+        "hz": 61.52,
+        "dbfs": -82.68
+      },
+      {
+        "hz": 73.24,
+        "dbfs": -84.53
+      },
+      {
+        "hz": 96.68,
+        "dbfs": -86.89
+      },
+      {
+        "hz": 128.91,
+        "dbfs": -88.25
+      },
+      {
+        "hz": 120.12,
+        "dbfs": -88.45
+      },
+      {
+        "hz": 114.26,
+        "dbfs": -88.72
+      },
+      {
+        "hz": 140.62,
+        "dbfs": -90.69
+      }
+    ]
+  },
+  "eccesso_max_db": 74.5,
+  "eccesso_hz": 28300.78,
+  "eccesso_bersaglio_db": 74.5
+}

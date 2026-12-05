@@ -1,0 +1,5 @@
+id_misura,data_ora_sito,fuso,sito,lat,lon,quota_m,tipo_misura,strumento,seriale,taratura_data,metodo,catena,parametri_valore,unita,valore_fondo,valore_eccesso,meteo,operatori,file_allegati,etichetta,note
+VIS-2024-09-A01,2024-09-05T09:14:55,UTC+2,Visoko,PENDING,PENDING,PENDING,archeoacustica,PENDING,PENDING,PENDING,spettro_medio_welch,PENDING,PENDING,dBFS,PENDING,PENDING,PENDING,PENDING,20240905091455.WAV,MISURATO,registrazione di campo; scheda strumentale da compilare
+VIS-2024-09-A02,2024-09-05T10:16:46,UTC+2,Visoko,PENDING,PENDING,PENDING,archeoacustica,PENDING,PENDING,PENDING,spettro_medio_welch,PENDING,PENDING,dBFS,PENDING,PENDING,PENDING,PENDING,20240905101646.WAV,MISURATO,registrazione di campo
+ZAV-2024-09-A01,PENDING,UTC+2,Zavidovici,PENDING,PENDING,PENDING,archeoacustica,PENDING,PENDING,PENDING,spettro_medio_welch,PENDING,PENDING,dBFS,PENDING,PENDING,PENDING,PENDING,PENDING,PROPOSTO,sessione da documentare
+CL-001,PENDING,PENDING,luogo_dichiarato,PENDING,PENDING,PENDING,campione_litico,PENDING,PENDING,PENDING,scheda_C,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,Cuore_di_Luna,MISURATO,esistenza del campione e foto
