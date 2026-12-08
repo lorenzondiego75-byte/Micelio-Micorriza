@@ -54,6 +54,17 @@ def read_wav_mono(path: Path) -> tuple[np.ndarray, int]:
     return x, sr
 
 
+def highpass(x: np.ndarray, sr: int, fc: float) -> np.ndarray:
+    """Taglio netto delle frequenze sotto fc con maschera FFT (zero-phase)."""
+    if fc <= 0:
+        return x
+    n = len(x)
+    X = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1.0 / sr)
+    X[f < fc] = 0
+    return np.fft.irfft(X, n=n)
+
+
 def mean_spectrum(x: np.ndarray, sr: int, nfft: int = 1 << 16) -> tuple[np.ndarray, np.ndarray]:
     if len(x) < nfft:
         nfft = 1 << int(np.floor(np.log2(len(x))))
@@ -91,8 +102,10 @@ def find_peaks(freqs: np.ndarray, spec: np.ndarray, n: int = 8, min_delta_db: fl
     return out[:n]
 
 
-def scan(path: Path, target: float | None, nfft: int) -> dict:
+def scan(path: Path, target: float | None, nfft: int, hpf: float = 0.0) -> dict:
     x, sr = read_wav_mono(path)
+    if hpf:
+        x = highpass(x, sr, hpf)
     freqs, spec = mean_spectrum(x, sr, nfft)
     res = {
         "file": str(path),
@@ -100,6 +113,7 @@ def scan(path: Path, target: float | None, nfft: int) -> dict:
         "durata_s": round(len(x) / sr, 3),
         "rms_dbfs": round(float(20 * np.log10(max(np.sqrt(np.mean(x ** 2)), 1e-12))), 2),
         "nfft": nfft,
+        "hpf_hz": hpf,
         "risoluzione_hz": round(sr / nfft, 3),
         "picchi": find_peaks(freqs, spec),
     }
@@ -116,14 +130,15 @@ def main() -> int:
     ap.add_argument("--background", type=Path, default=None, help="WAV di fondo, stesso strumento, luogo di controllo")
     ap.add_argument("--target", type=float, default=None, help="frequenza bersaglio in Hz (es. 28300)")
     ap.add_argument("--nfft", type=int, default=1 << 16)
+    ap.add_argument("--hpf", type=float, default=0.0, help="taglia le frequenze sotto questo valore (Hz)")
     ap.add_argument("--json", type=Path, default=None)
     ap.add_argument("--png", type=Path, default=None)
     a = ap.parse_args()
 
-    res, freqs, spec = scan(a.wav, a.target, a.nfft)
+    res, freqs, spec = scan(a.wav, a.target, a.nfft, a.hpf)
 
     if a.background is not None:
-        bres, bfreqs, bspec = scan(a.background, a.target, a.nfft)
+        bres, bfreqs, bspec = scan(a.background, a.target, a.nfft, a.hpf)
         if bres["sample_rate"] != res["sample_rate"]:
             print("ATTENZIONE: fondo e segnale hanno sample rate diverso: confronto non valido", file=sys.stderr)
         diff = spec - bspec
